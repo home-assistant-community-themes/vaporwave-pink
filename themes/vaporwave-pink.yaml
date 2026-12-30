@@ -1,3 +1,4 @@
+---
 vaporwave-pink:
   # Background image
   background: 'center / cover no-repeat url("/local/lovelace-ui/pink-with-mountains.jpg") fixed'
@@ -24,16 +25,16 @@ vaporwave-pink:
 
   secondary-background-color: "var(--yellow)"
   secondary-text-color: "var(--purple)"
-  
+
   # Card-Specific Modifications
-  ha-card-box-shadow: "10px 10px 17px -8px #A9A9A9" # Shadows on cards. Same as `shadow-elevation-2dp_-_box-shadow:
-  ha-card-border-radius: "10px" # Rounded corners on cards. NOTE: may not work with custom cards.
-  ha-card-background: '#FFF' # Defines the background for cards.
+  ha-card-box-shadow: "10px 10px 17px -8px #A9A9A9"  # Shadows on cards. Same as `shadow-elevation-2dp_-_box-shadow:
+  ha-card-border-radius: "10px"  # Rounded corners on cards. NOTE: may not work with custom cards.
+  ha-card-background: '#FFF'  # Defines the background for cards.
 
   disabled-text-color: "var(--gray)"
-  
+
   divider-color: "rgba(255, 255, 255, 0.12)"
-  
+
   paper-card-background-color: "var(--white)"
   paper-card-header-color: "#var(--paper-item-icon-color)"
   card-background-color: "var(--paper-card-background-color)"
@@ -45,13 +46,13 @@ vaporwave-pink:
   paper-grey-50: "var(--primary-text-color)"
   paper-grey-200: "var(-gray)"
   google-red-500: "var(--orange)"
-  
+
   label-badge-background-color: "var(--secondary-background-color)"
   label-badge-text-color: "var(--text-primary-color)"
-  
+
   paper-item-icon-active-color: "var(--green)"
   paper-item-icon_-_color: "var(--primary-text-color)"
-  
+
   sidebar-icon-color: "var(--light)"
   sidebar-text-color: "var(--light)"
   sidebar-selected-background-color: "var(--green)"
@@ -66,7 +67,7 @@ vaporwave-pink:
 
   switch-unchecked-color: "var(--green)"
   switch-unchecked-button-color: "var(--green)"
-    
+
   # Themable CCS vars in HACS (https://hacs.xyz/docs/basic/theming)
   link-text-color: "var(--green)"
   hacs-status-installed: "var(--green)"
