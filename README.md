@@ -23,6 +23,19 @@ This is a theme for [Home Assistant](https://www.home-assistant.io/). You can in
 ## Optional disable background
 Remove or comment out the 3rd line in the file `themes/vaporwave-pink.yaml`
 
+## Development
+
+With Docker and Compose installed, run these from this repository:
+
+```bash
+docker compose up               # Home Assistant with this theme, at http://localhost:8123
+docker compose run --rm lint    # the pull request check
+```
+
+Sign in with `dev` / `dev`. Saving `themes/vaporwave-pink.yaml` updates the open page. The "Theme check" dashboard shows the common cards and controls.
+
+Editors that support [dev containers](https://containers.dev/supporting) can open this repository in the same container.
+
 ## Attributions
 - Background Image from [a0a0a0 @ wallhaven](https://whvn.cc/5wdj69)
 - Home layout heavily inspired by [Isabella Gross Alström](https://isabellaalstrom.github.io/)
